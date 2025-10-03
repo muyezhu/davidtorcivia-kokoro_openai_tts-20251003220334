@@ -9,6 +9,11 @@ CONF_VOICE = "voice"
 CONF_SPEED = "speed"
 CONF_URL = "url"
 UNIQUE_ID = "unique_id"
+CONF_ENGINE = "engine"
+CONF_STREAM = "stream"
+DEFAULT_ENGINE = "OpenAI"
+ENGINES = ["OpenAI","Kokoro"]
+
 
 MODELS = ["tts-1", "tts-1-hd", "gpt-4o-mini-tts"]
 VOICES = ["alloy", "ash", "ballad", "coral", "echo", "fable", "onyx", "nova", "sage", "shimmer"]
